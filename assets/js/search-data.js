@@ -407,7 +407,7 @@ ninja.data = [{
               window.location.href = "/projects/9_project/";
             },},{id: "projects-agent-memory",
           title: 'Agent Memory',
-          description: "Storage and retrieval of LLM reasoning traces at scale. MLSys 2027 submission.",
+          description: "Storage and retrieval of LLM reasoning traces at scale. Papers under preparation.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/agent-memory/";
             },},{id: "projects-caps",
@@ -417,12 +417,12 @@ ninja.data = [{
               window.location.href = "/projects/caps/";
             },},{id: "projects-federated-skill-sharing",
           title: 'Federated Skill Sharing',
-          description: "Federated sharing of skill templates while keeping private context local. MLSys 2027 submission.",
+          description: "Federated sharing of skill templates while keeping private context local. Papers under preparation.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/federated-skill-sharing/";
             },},{id: "projects-lads",
           title: 'LADs',
-          description: "Six-agent framework for configuration, deployment, monitoring, and repair. First author, MLSys 2027 submission.",
+          description: "Six-agent framework for configuration, deployment, monitoring, and repair. First author, papers under preparation.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/lads/";
             },},{id: "projects-llm-affordability-index",
@@ -437,7 +437,7 @@ ninja.data = [{
               window.location.href = "/projects/sem-dpo/";
             },},{id: "projects-skillgraph",
           title: 'SkillGraph',
-          description: "GraphRAG skill graph for reusing diagnostic reasoning from agent traces. First author, MLSys 2027 submission.",
+          description: "GraphRAG skill graph for reusing diagnostic reasoning from agent traces. First author, papers under preparation.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/skillgraph/";
             },},{id: "teachings-data-science-fundamentals",
