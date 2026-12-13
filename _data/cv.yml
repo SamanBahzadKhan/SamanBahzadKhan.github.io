@@ -41,7 +41,7 @@ cv:
         company: "Advisors: Dr. Ali Anwar, University of Minnesota · Dr. Ali R. Butt, Virginia Tech"
         start_date: 2025
         end_date: 2026
-        summary: First author. Submission at MLSys 2027
+        summary: First author. Papers under preparation
         highlights:
           - "Co-developed a six-agent framework for configuration, deployment, monitoring, and automated repair; achieved 68% deployment success across 180 Dask, Redis, and Ray tasks and repaired 94% of runtime failures within three iterations."
           - Adapted two existing systems as baselines and substantially redesigned the evaluation and technical presentation to better establish LADs' gains over prior approaches.
@@ -51,7 +51,7 @@ cv:
         company: "Advisors: Dr. Tianyin Xu, University of Illinois Urbana-Champaign · Dr. Ali Anwar, University of Minnesota"
         start_date: 2026
         end_date: present
-        summary: First author. Submission at MLSys 2027
+        summary: First author. Papers under preparation
         highlights:
           - "Leading development of a GraphRAG-based skill graph for extracting and reusing diagnostic reasoning from agent trajectories; built a database of reasoning traces for skill extraction and retrieval on new system incidents."
           - Identified shortcut behavior that corrupts learned skills and designed a process-level critic that evaluates reasoning quality rather than final outcomes alone.
@@ -61,7 +61,7 @@ cv:
         company: "Advisor: Dr. Ali Anwar, University of Minnesota"
         start_date: 2026
         end_date: present
-        summary: Submission at MLSys 2027
+        summary: Papers under preparation
         highlights:
           - "Analyzed 535 queries across seven models, finding reasoning traces from under 1 KB to over 71 KB per query; developing co-location and indexing strategies for highly variable semantic reasoning workloads."
 
@@ -70,7 +70,7 @@ cv:
         company: "Advisors: Dr. Ali R. Butt, Virginia Tech · Dr. Ahmad Faraz Khan, Google"
         start_date: 2026
         end_date: present
-        summary: Submission at MLSys 2027
+        summary: Papers under preparation
         highlights:
           - Developing a federated framework where clients share reusable skill templates and generalized reasoning patterns through a global indexed library while keeping private context and final adaptation local.
 
@@ -104,7 +104,7 @@ cv:
         authors:
           - Saman Bahzad Khan
           - et al.
-        publisher: MLSys 2027 (Under Submission)
+        publisher: Papers under preparation
         releaseDate: 2026
         summary: A six-agent framework for configuration, deployment, monitoring, and automated repair. First author. 68% deployment success across 180 Dask, Redis, and Ray tasks, and 94% of runtime failures repaired within three iterations.
 
@@ -112,7 +112,7 @@ cv:
         authors:
           - Saman Bahzad Khan
           - et al.
-        publisher: MLSys 2027 (Under Submission)
+        publisher: Papers under preparation
         releaseDate: 2026
         summary: A GraphRAG-based skill graph for extracting and reusing diagnostic reasoning from agent trajectories, with a process-level critic for reasoning quality. First author.
 
@@ -120,7 +120,7 @@ cv:
         authors:
           - Saman Bahzad Khan
           - et al.
-        publisher: MLSys 2027 (Under Submission)
+        publisher: Papers under preparation
         releaseDate: 2026
         summary: Analysis of 535 queries across seven models, with reasoning traces from under 1 KB to over 71 KB per query, toward co-location and indexing for variable semantic workloads.
 
@@ -128,7 +128,7 @@ cv:
         authors:
           - Saman Bahzad Khan
           - et al.
-        publisher: MLSys 2027 (Under Submission)
+        publisher: Papers under preparation
         releaseDate: 2026
         summary: A federated framework for sharing reusable skill templates and generalized reasoning patterns while keeping private context and final adaptation local.
 

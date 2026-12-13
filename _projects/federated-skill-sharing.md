@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Federated Skill Sharing
-description: Federated sharing of skill templates while keeping private context local. MLSys 2027 submission.
+description: Federated sharing of skill templates while keeping private context local. Papers under preparation.
 importance: 5
 category: research
 related_publications: true
@@ -15,6 +15,6 @@ Advisors: [Dr. Ali R. Butt](https://scholar.google.com/citations?user=oqux_wcAAA
 
 Developing a federated framework where clients share reusable skill templates and generalized reasoning patterns through a global indexed library while keeping **private context and final adaptation local**.
 
-**Impact:** Submission at **MLSys 2027**.
+**Impact:** Papers under preparation.
 
 {% cite khan2026federated %}

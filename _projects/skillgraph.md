@@ -1,7 +1,7 @@
 ---
 layout: page
 title: SkillGraph
-description: GraphRAG skill graph for reusing diagnostic reasoning from agent traces. First author, MLSys 2027 submission.
+description: GraphRAG skill graph for reusing diagnostic reasoning from agent traces. First author, papers under preparation.
 importance: 3
 category: research
 related_publications: true
@@ -18,6 +18,6 @@ Leading development of a GraphRAG-based skill graph for extracting and reusing d
 - Built a **database of reasoning traces** for skill extraction and retrieval on new system incidents.
 - Identified shortcut behavior that corrupts learned skills and designed a **process-level critic** that evaluates reasoning quality rather than final outcomes alone.
 
-**Impact:** Submission at **MLSys 2027**.
+**Impact:** Papers under preparation.
 
 {% cite khan2026skillgraph %}

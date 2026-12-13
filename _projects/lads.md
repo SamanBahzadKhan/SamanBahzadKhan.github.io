@@ -1,7 +1,7 @@
 ---
 layout: page
 title: LADs
-description: Six-agent framework for configuration, deployment, monitoring, and repair. First author, MLSys 2027 submission.
+description: Six-agent framework for configuration, deployment, monitoring, and repair. First author, papers under preparation.
 importance: 2
 category: research
 related_publications: true
@@ -19,6 +19,6 @@ Co-developed a six-agent framework for configuration, deployment, monitoring, an
 - Repaired **94% of runtime failures within three iterations**.
 - Adapted two existing systems as baselines and substantially redesigned the evaluation and technical presentation to better establish LADs' gains over prior approaches.
 
-**Impact:** Submission at **MLSys 2027**. [Download the paper (PDF)](/assets/pdf/LADS.pdf)
+**Impact:** Papers under preparation. [Download the paper (PDF)](/assets/pdf/LADS.pdf)
 
 {% cite khan2025lads %}
